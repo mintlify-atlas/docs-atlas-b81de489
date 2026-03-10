@@ -1,0 +1,65 @@
+{
+  "projectType": "general",
+  "projectName": "Apuntes de Hacking",
+  "projectDescription": "Guía educativa sobre hacking, ciberseguridad, tipos de hackers y los ciberataques más importantes de la historia",
+  "theme": "aspen",
+  "primaryColor": "#DC2626",
+  "lightColor": "#EF4444",
+  "darkColor": "#991B1B",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Introducción",
+        "pages": [
+          "introduction",
+          "what-is-hacker"
+        ]
+      },
+      {
+        "group": "Fundamentos",
+        "pages": [
+          "fundamentals/types-of-hackers",
+          "fundamentals/terminology"
+        ]
+      },
+      {
+        "group": "Historia",
+        "pages": [
+          "history/major-cyberattacks",
+          "history/influential-hacker-groups"
+        ]
+      },
+      {
+        "group": "Recursos",
+        "pages": [
+          "resources/references",
+          "resources/glossary"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Clasificación completa de tipos de hackers (White Hat, Black Hat, Gray Hat)",
+    "Cronología de los mayores ciberataques de la historia (2000-2017)",
+    "Terminología clave de ciberseguridad y hacking",
+    "Grupos de hackers más influyentes",
+    "Recursos educativos y referencias especializadas"
+  ],
+  "publicApiSurface": [
+    "¿Qué es un Hacker? - Definición y conceptos básicos",
+    "White Hat (Hackers Éticos) - Profesionales de seguridad",
+    "Black Hat (Crackers) - Hackers maliciosos",
+    "Gray Hat - Hackers en la zona gris",
+    "Phreakers - Hackers de telefonía",
+    "Script-Kiddies/Lammers - Principiantes sin conocimientos profundos",
+    "Hacktivistas - Activismo digital",
+    "I LOVE YOU (2000) - Primer ataque masivo de gusano",
+    "Stuxnet (2010) - Ciberarma contra infraestructura nuclear",
+    "WannaCry (2017) - Ransomware global",
+    "WikiLeaks (2007) - Filtraciones de documentos clasificados",
+    "Heartbleed (2012-2014) - Vulnerabilidad en OpenSSL",
+    "Sony Pictures (2014) - Ataque por motivos políticos",
+    "Ashley Madison (2015) - Filtración de datos personales",
+    "Yahoo (2013-2014) - Brecha de 3.000 millones de cuentas"
+  ]
+}
